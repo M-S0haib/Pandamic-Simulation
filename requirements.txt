@@ -1,0 +1,26 @@
+# ─── Core ────────────────────────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ─── Agent-Based Modeling ─────────────────────────────────────────────────────
+# Pinned to 2.x; Mesa 3.0 has breaking API changes
+mesa>=2.1.0,<3.0.0
+
+# ─── Deep Learning ───────────────────────────────────────────────────────────
+# tensorflow>=2.13.0          # CPU build is fine; use tensorflow-cpu to save space
+tensorflow-cpu>=2.13.0    # ← uncomment this and comment tensorflow above for CPU-only
+
+# ─── Data Processing ─────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ─── Visualisation ───────────────────────────────────────────────────────────
+plotly>=5.15.0
+matplotlib>=3.7.0           # used internally; Plotly is primary for the GUI
+seaborn>=0.12.0
+
+# ─── Explainability (optional – needed for SHAP page) ────────────────────────
+shap>=0.43.0
+
+# ─── Utilities ───────────────────────────────────────────────────────────────
+joblib>=1.3.0
